@@ -1,5 +1,5 @@
 
-// Q1. Alert
+// Q1. AlertS
 alert("Welcome to JavaScript");
 
 // Q2. Alert with Variable
@@ -15,10 +15,10 @@ console.log(lastName);
 // Q4. let
 let age = 15;
 age = 16;
-console.log(age); // 16
+console.log(age);
 
 // Q5. const
-const country = "Your Country"; 
+const country = "Pakistan"; 
 console.log(country);
 
 // Q6. Prompt
